@@ -50,7 +50,7 @@ ImagePostHub(image_post_hub)
 - timestamp ※自動で作成
 - image
 
-## ユーザー機能(user)
+## ログイン機能(user)
 
 
 ### 必要画面
