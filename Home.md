@@ -31,7 +31,7 @@ dicのRuby on Rails基礎シリーズ課題【FacebookClone】を行う
 
 # 設計
 # アプリの名前
-ImagePosts
+ImagePostHub(image_post_hub)
 
 ## 画像機能(picture)
 
