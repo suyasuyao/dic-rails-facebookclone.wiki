@@ -49,23 +49,34 @@ ImagePostHub(image_post_hub)
 - id ※自動で作成
 - timestamp ※自動で作成
 - image
+- user_id 外部キー
 
 ## ログイン機能(user)
 
+ユーザー管理を行い、ログイン機能を提供する
 
 ### 必要画面
 - 作成
 - 作成確認
 - 詳細
-- 一覧
 - 編集
 - 削除
+- ログイン
+
+ユーザー一覧が確認できるとまずいため、
+一覧画面は用意しない。
+
+- ログインしているかどうかで変化するヘッダー
 
 ### モデル
 - id ※自動で作成
+- name
+- email
+- password_digest (bcryptのhas_secure_passwordを利用)
 - timestamp ※自動で作成
 
 
-bootstrapを使う
-ヘッダーとフッターにわける
 
+# 必要gem
+bootstrap
+bcrypt
