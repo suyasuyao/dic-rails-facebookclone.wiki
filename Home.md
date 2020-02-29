@@ -78,5 +78,5 @@ ImagePostHub(image_post_hub)
 
 
 # 必要gem
-bootstrap
-bcrypt
+- bootstrap
+- bcrypt
